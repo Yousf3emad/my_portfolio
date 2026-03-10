@@ -9,7 +9,7 @@ List<String> navItems = [
 
 List<IconData> menueIcons = [
   Icons.home,
-  Icons.android_outlined,
-  Icons.back_hand,
+  Icons.handyman_outlined,
+  Icons.apps_outlined,
   Icons.quick_contacts_mail_outlined,
 ];
