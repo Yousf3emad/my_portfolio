@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:my_portfolio/constants/colors.dart';
 import 'package:my_portfolio/widgets/main/about/about_txt.dart';
-import 'package:my_portfolio/widgets/main/about/get_in_touch_btn.dart';
+import 'package:my_portfolio/widgets/shared/get_in_touch_btn.dart';
 
 class AboutDesktopSection extends StatelessWidget {
   const AboutDesktopSection({super.key});
@@ -24,7 +24,7 @@ class AboutDesktopSection extends StatelessWidget {
                       children: [
                         const AboutTxt(),
                         const SizedBox(height: 15.0),
-                        const GetInTouchBtn()
+                         GetInTouchBtn(onPressed: (){},)
                       ],
                     ),
                     ClipRRect(

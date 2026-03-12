@@ -2,14 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:my_portfolio/constants/colors.dart';
 
 class GetInTouchBtn extends StatelessWidget {
-  const GetInTouchBtn({super.key});
-
+  const GetInTouchBtn({super.key, this.width = 250.0, required this.onPressed});
+  final double width;
+  final VoidCallback onPressed;
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      width: 250.0,
+      width: width,
       child: ElevatedButton(
-        onPressed: () {},
+        onPressed: onPressed,
         style: ElevatedButton.styleFrom(
           backgroundColor: CustomColors.yellowPrimary,
         ),
