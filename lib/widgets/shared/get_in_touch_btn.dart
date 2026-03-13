@@ -8,6 +8,7 @@ class GetInTouchBtn extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SizedBox(
+      height: kBottomNavigationBarHeight,
       width: width,
       child: ElevatedButton(
         onPressed: onPressed,
@@ -18,7 +19,7 @@ class GetInTouchBtn extends StatelessWidget {
           'Get in Touch',
           style: TextStyle(
             fontSize: 18.0,
-            fontWeight: FontWeight.w500,
+            fontWeight: FontWeight.w600,
             color: CustomColors.whitePrimary,
           ),
         ),

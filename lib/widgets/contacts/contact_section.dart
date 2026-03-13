@@ -28,7 +28,7 @@ class ContactSection extends StatelessWidget {
               color: CustomColors.whitePrimary,
             ),
           ),
-          SizedBox(height: 30),
+          SizedBox(height: 50),
           ConstrainedBox(
             constraints: BoxConstraints(maxWidth: 700.0),
             child: LayoutBuilder(

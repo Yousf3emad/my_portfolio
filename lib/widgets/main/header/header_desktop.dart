@@ -5,8 +5,8 @@ import 'package:my_portfolio/constants/styles.dart';
 import 'package:my_portfolio/widgets/main/header/logo.dart';
 
 class HeaderDesktop extends StatelessWidget {
-  const HeaderDesktop({super.key});
-
+  const HeaderDesktop({super.key, required this.onNavItemTap});
+final Function(int) onNavItemTap;
   @override
   Widget build(BuildContext context) {
     return Container(
@@ -23,7 +23,9 @@ class HeaderDesktop extends StatelessWidget {
                   Padding(
                     padding: const EdgeInsets.only(right: 20.0),
                     child: TextButton(
-                      onPressed: () {},
+                      onPressed: () {
+                        onNavItemTap(i);
+                      },
                       child: Text(
                         navItems[i],
                         style: const TextStyle(
